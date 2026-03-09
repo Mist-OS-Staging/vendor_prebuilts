@@ -1,0 +1,12 @@
+android_app_import {
+    name: "ViviMusic",
+    apk: "ViviMusic/ViviMusic.apk",
+    presigned: true,
+    privileged: true,
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: true,
+    },
+    uses_libs: [],
+    optional_uses_libs: [],
+}
